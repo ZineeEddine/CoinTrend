@@ -8,10 +8,7 @@ import androidx.lifecycle.viewModelScope
 import com.cointrend.domain.features.app.IsPlayStoreReviewAlertAlreadyShownUseCase
 import com.cointrend.domain.features.app.SetPlayStoreReviewAlertShownUseCase
 import com.cointrend.domain.features.settings.GetSettingsConfigurationFlowUseCase
-import com.cointrend.domain.features.settings.models.SettingsConfiguration
 import com.cointrend.domain.models.LaunchingPage
-import com.cointrend.presentation.mappers.LaunchingPageMapper
-import com.cointrend.presentation.models.Screen
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.firstOrNull
@@ -24,8 +21,7 @@ import javax.inject.Inject
 class MainViewModel @Inject constructor(
     private val isPlayStoreReviewAlertAlreadyShownUseCase: IsPlayStoreReviewAlertAlreadyShownUseCase,
     private val setPlayStoreReviewAlertShownUseCase: SetPlayStoreReviewAlertShownUseCase,
-    private val getSettingsConfigurationFlowUseCase: GetSettingsConfigurationFlowUseCase,
-    private val launchingPageMapper: LaunchingPageMapper,
+    private val getSettingsConfigurationFlowUseCase: GetSettingsConfigurationFlowUseCase
 ) : ViewModel() {
 
     var shouldShowPlayStoreReviewAlert by mutableStateOf(false)
