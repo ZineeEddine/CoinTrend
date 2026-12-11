@@ -86,7 +86,7 @@ class GetSettingsConfigurationFlowUseCaseTest : BaseCoroutineTestWithTestDispatc
             currency = Currency.BTC,
             ordering = Ordering.PriceChangeAsc,
             defaultTimeRange = TimeRange.Max,
-            defaultLaunchingPage = LaunchingPage.Market
+            defaultLaunchingPage = LaunchingPage.Favorites
         )
 
         coEvery { settingsRepository.getSettingsConfigurationFlow() } returns flow {

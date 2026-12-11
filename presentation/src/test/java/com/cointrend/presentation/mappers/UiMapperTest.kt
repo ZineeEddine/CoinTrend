@@ -1,6 +1,5 @@
 package com.cointrend.presentation.mappers
 
-import androidx.compose.runtime.LaunchedEffect
 import com.cointrend.domain.features.settings.models.GlobalSettingsConfiguration
 import com.cointrend.domain.models.Currency
 import com.cointrend.domain.models.LaunchingPage
