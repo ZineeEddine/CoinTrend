@@ -9,7 +9,7 @@ class SetLaunchingPageUseCase @Inject constructor(
     private val getSettingsConfigurationFlowUseCase: GetSettingsConfigurationFlowUseCase,
 ) {
 
-    suspend operator fun invoke(launchingPage:  LaunchingPage): Result<Unit> {
+    suspend operator fun invoke(launchingPage: LaunchingPage): Result<Unit> {
         val result = settingsRepository.setDefaultLaunchingPage(launchingPage = launchingPage)
 
         return if (result.isSuccess) {
@@ -17,7 +17,6 @@ class SetLaunchingPageUseCase @Inject constructor(
                 // Before returning, getSettingsConfigurationFlowUseCase() is called so that
                 // the GlobalSettingsConfiguration is updated immediately with the new settings.
                 getSettingsConfigurationFlowUseCase().firstOrNull()
-
 
                 result
             } catch (e: Exception) {

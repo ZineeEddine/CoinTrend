@@ -34,6 +34,6 @@ interface SettingsLocalDataSource {
 
     fun getSettingsFlow(): Flow<SettingsConfiguration?>
     suspend fun setDefaultTimeRange(timeRange: TimeRange)
-    suspend fun  setDefaultLaunchingPage(launchingPage: LaunchingPage)
+    suspend fun setDefaultLaunchingPage(launchingPage: LaunchingPage)
 
 }
