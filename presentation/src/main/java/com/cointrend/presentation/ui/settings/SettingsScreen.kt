@@ -154,7 +154,7 @@ fun SettingsScreen(
                                 onClick = { viewModel.onLaunchingPageSelected(settingsLaunchingPageUi = item) },
                                 role = Role.RadioButton
                             ),
-                            name = item.uiString,
+                            name = stringResource(id = item.title),
                             selected = item == viewModel.state.selectedLaunchingPage,
                             showDivider = index != launchingPageOptions.lastIndex
                         )

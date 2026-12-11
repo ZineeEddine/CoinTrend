@@ -31,7 +31,7 @@ class SettingsUiMapper @Inject constructor() {
     fun mapLaunchingPageUi(launchingPage: LaunchingPage): SettingsLaunchingPageUi {
         return when(launchingPage) {
             LaunchingPage.Market -> SettingsLaunchingPageUi.Market
-            LaunchingPage.Favorites -> SettingsLaunchingPageUi.Favorite
+            LaunchingPage.Favorites -> SettingsLaunchingPageUi.Favorites
         }
     }
 

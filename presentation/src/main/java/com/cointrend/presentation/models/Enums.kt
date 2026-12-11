@@ -69,8 +69,8 @@ enum class BottomNavigationItem(
 
 enum class SettingsLaunchingPageUi(
     val page: LaunchingPage,
-    val uiString: String
+    @param:StringRes val title: Int
 ) {
-    Market(LaunchingPage.Market, "Market"),
-    Favorite(LaunchingPage.Favorites, "Favorites"),
+    Market(LaunchingPage.Market, R.string.market),
+    Favorites(LaunchingPage.Favorites, R.string.favorite),
 }
