@@ -17,5 +17,6 @@ data class SettingsEntity(
     val defaultTimeRange: TimeRange,
     val currency: Currency,
     val defaultOrdering: Ordering,
+    @ColumnInfo(defaultValue = "Market")
     val defaultLaunchingPage: LaunchingPage
 )
